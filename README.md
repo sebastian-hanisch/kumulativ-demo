@@ -49,7 +49,7 @@ Messreihen: Zufallsinstanzen mit Dauern 1 bis 9, **je 10 feste Instanzen** (Zufa
 
 ## Ehrliche Grenzen
 
-- **Eigene einfache Fassungen, nach Gedächtnis, nicht gegen die Literatur geprüft.** Timetabling und Energie-Überlastprüfung sind selbst geschrieben; zu kumulativer Propagation ist keine Primärquelle gelesen. „Die Energieprüfung bringt kaum Wirkung“ gilt für diese Fassung (nur Fehlschlag, keine Verschiebung von Fenstern), nicht für Edge-Finding oder energetisches Schließen im Sinne der Literatur.
+- **Eigene einfache Fassungen, nach Gedächtnis, nicht gegen die Literatur geprüft.** Timetabling und Energie-Überlastprüfung sind ohne Fremdpaket geschrieben; zu kumulativer Propagation ist keine Primärquelle gelesen. „Die Energieprüfung bringt kaum Wirkung“ gilt für diese Fassung (nur Fehlschlag, keine Verschiebung von Fenstern), nicht für Edge-Finding oder energetisches Schließen im Sinne der Literatur.
 - **Eine Verzweigungsregel, eine Startschranke, kleine Instanzen.** Die Knotenzahlen gelten für diese Regel und die beste von fünf seriellen Konstruktionen als Start, für Dauern 1 bis 9 und Zellen bis n = 20 mit 10 Instanzen je Zelle. Sie sagen nichts über Benchmark-Instanzen (PSPLIB).
 - **Knoten sind keine Rechenzeit.** Stufe 1 und 2 kosten je Knoten mehr als Stufe 0; die Kosten je Knoten sind nicht gemessen. Mediane, bei denen Läufe am Budget abbrachen, sind untere Schranken; in B und C liegt der Median selbst am Budget.
 - **Zehn Instanzen je Zelle.** Aussagen über Mediane und Anteile (7 gegen 9 gegen 9 von 10) sind entsprechend unsicher; die Energie-Ersparnis in B und C stützt sich auf 3 beziehungsweise 2 Instanzen.
